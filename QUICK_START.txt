@@ -1,0 +1,1 @@
+Extract ZIP -> setup_windows.bat -> run_windows.bat -> open http://127.0.0.1:5000 -> Train -> Inspect benign/attack samples.
